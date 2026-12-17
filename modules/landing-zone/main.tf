@@ -7,7 +7,7 @@ locals {
       Name        = lower(var.name)
       Environment = var.environment
       ManagedBy   = "Terraform"
-      FleetUpdate = "shared-module-change-3"
+      FleetUpdate = "shared-module-change-4"
     },
     var.extra_tags
   )
